@@ -1,0 +1,702 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R] /Count 14 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3761 >>
+stream
+BT /F2 19 Tf 1 0 0 1 64.0 726.0 Tm (THE SOLO FAMILY LAWYER'S LEVERAGE) Tj ET
+BT /F2 19 Tf 1 0 0 1 64.0 692.0 Tm (PLAYBOOK) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 653.0 Tm (How to Run a 20-Lawyer Practice on a One-Lawyer Payroll) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 635.0 Tm (You're one lawyer. Start acting like twenty.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 607.5 m 548 607.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 581.5 Tm (Foreword: The Firm Across the Table) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 559.5 Tm (They've got six paralegals and an associate bench. Their war chest shows up in every motion, every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 545.0 Tm (meticulously tabbed exhibit binder, every deposition outline that runs twenty pages deep.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 523.5 Tm (You've got you. And maybe a part-time assistant if you're lucky.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 502.0 Tm (For decades, that imbalance decided cases before they started. The bigger firm out-papered you,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 487.5 Tm (out-prepared you, and outlasted your clients' retainers. Leverage -- real, operational leverage -- was) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 473.0 Tm (something only big firms could buy, and they bought it with payroll.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 451.5 Tm (That era is over.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 430.0 Tm (This playbook is about a different kind of leverage: AI teammates that draft, organize, flag, and surface) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 415.5 Tm (-- while you stay the lawyer who decides. Every draft reviewed. Every fact cited. Every word that leaves) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 401.0 Tm (the firm approved by you, the attorney of record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 379.5 Tm (This isn't theory. Each chapter is built around workflows solo family lawyers are running right now:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 365.0 Tm (intake that never drops a case, evidence timelines that build themselves, deposition prep in hours) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 350.5 Tm (instead of weeks, trust ledgers that reconcile without Sunday-night dread. Along the way, I'll show you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 336.0 Tm (how the two AI teammates at the center of this playbook work -- Donna, a Paralegal AI that builds your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 321.5 Tm (case, and Oliver, a firm-ops AI that runs your business -- inside the FamilyCase.AI workspace. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 307.0 Tm (concepts stand on their own; the tools just make them automatic.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 285.5 Tm (Read it cover to cover, or jump to the chapter that's bleeding money in your practice right now. Either) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 271.0 Tm (way, the last chapter gives you a 90-day plan to rebuild your firm around leverage instead of hours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 249.5 Tm (Let's go outgun them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 228.0 Tm (-- The FamilyCase team) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 200.5 m 548 200.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 174.5 Tm (Table of Contents) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 151.5 Tm (-  The Math of Leverage: Why One Lawyer Can Out-Produce Twenty) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 134.0 Tm (-  Intake That Never Sleeps: Catch Every Case, Qualify Every Client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 116.5 Tm (-  Evidence Without the Grind: Timelines, Exhibit Indexes, and the Truth of Your Case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 99.0 Tm (-  Deposition Prep in Hours, Not Weeks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 81.5 Tm (-  Trial Prep: The Binder, the Proof Chart, and the Foundations) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (1) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4458 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 68.0 725.0 Tm (-  Client Comms: Calm Clients, Fewer 9 PM Calls, More Referrals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 707.5 Tm (-  Trust Accounting Guardrails: Sleep at Night) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 690.0 Tm (-  Pricing the Leverage: Flat Fees With Margin, Hourly With Confidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 672.5 Tm (-  Hiring vs. AI Teammates: Run the Numbers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 655.0 Tm (-  Your 90-Day Implementation Plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 637.5 Tm (-  The Rules of Leverage: Guardrails That Keep You the Lawyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 620.0 Tm (-  The Leverage Toolkit: Checklists You Can Use Today) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 597.5 m 548 597.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 571.5 Tm (1. The Math of Leverage: Why One Lawyer Can Out-Produce Twenty) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 549.5 Tm (Let's start with an uncomfortable arithmetic problem.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 528.0 Tm (A solo family lawyer bills, on average, somewhere around 2.5 to 3 hours a day. The rest disappears into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 513.5 Tm (the black hole every solo knows by heart: answering client messages, chasing documents, formatting) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 499.0 Tm (exhibits, updating the calendar, reconciling trust, drafting the same declaration for the forty-seventh) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 484.5 Tm (time.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 463.0 Tm (The firm across the table doesn't have this problem. They have a paralegal who does nothing but) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 448.5 Tm (exhibits. An associate who does nothing but discovery. An office manager who does nothing but intake) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 434.0 Tm (and billing. Each of those people costs the firm $60,000-$120,000+ fully loaded, but each one multiplies) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 419.5 Tm (the billable output of the lawyers above them.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 398.0 Tm (That multiplier is leverage. And for a solo, it's been priced out of reach -- until now.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 376.5 Tm (Here's the new math:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 354.0 Tm (-  A paralegal AI \(Donna\) drafts your evidence timelines, exhibit indexes, and prep packets -- reviewed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 339.5 Tm (by you, cited to your sources -- for a fraction of one paralegal's salary.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 322.0 Tm (-  A firm-ops AI \(Oliver\) runs intake, flags trust and billing risks, and drafts invoices -- work that) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 307.5 Tm (previously required an office manager or sat in your Sunday-night queue.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 290.0 Tm (-  You keep the only job AI can't do: exercising legal judgment, advising clients, and standing up in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 275.5 Tm (court as the attorney of record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 259.0 Tm (When the non-judgment work compresses from hours to minutes, the bottleneck in your firm stops being) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 244.5 Tm ("how much can I do" and becomes "how many cases do I want to take." That's the 20-lawyer feeling:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 230.0 Tm (the confidence to take the case anyway, because the machine behind you can absorb it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 208.5 Tm (The one rule that makes all of this work: every AI draft is a draft. It waits for your review. Every fact) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 194.0 Tm (shows its source. You approve, refine, and own every word before it leaves the firm. Leverage without) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 179.5 Tm (review is just recklessness with better formatting. Leverage with review is how a solo outguns a staffed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 165.0 Tm (firm -- and stays the attorney of record on every matter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 143.5 Tm (Leverage principle #1: Buy back your hours at the top of the value chain. Anything that doesn't require) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 129.0 Tm (legal judgment is a candidate for automation -- and anything that does require it gets more of your time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 114.5 Tm (when the rest is handled.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 87.0 m 548 87.0 l S
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (2) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4792 >>
+stream
+BT /F2 14.5 Tf 1 0 0 1 64.0 714.0 Tm (2. Intake That Never Sleeps: Catch Every Case, Qualify Every Client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 692.0 Tm (Intake is where solo practices bleed. The call comes in at 7:40 PM while you're putting the kids to bed.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 677.5 Tm (You mean to call back. You forget until Thursday. She's already signed with the firm across the table --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 663.0 Tm (the one with a person whose entire job is answering the phone.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 641.5 Tm (The leaky-funnel reality: For most solos, intake is a Post-it system. No structured conflict check, no) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 627.0 Tm (consistent consultation fee policy, no follow-up sequence for the leads who "need to think about it.") Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 612.5 Tm (Industry data has long shown that a huge share of legal inquiries never get a response at all. Every one) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 598.0 Tm (of those is a case you never got to win.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 567.5 Tm (Build the intake machine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 549.5 Tm (Step 1: Capture everything, instantly. Every inquiry -- call, web form, referral -- lands in one queue with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 535.0 Tm (a timestamp. An auto-response goes out in under a minute: "Thanks for reaching out. Here's what) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 520.5 Tm (happens next." Speed is the single biggest predictor of conversion. You don't need to be awake; the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 506.0 Tm (system does.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 484.5 Tm (Step 2: Conflict-check before you talk. Before a word of substance is exchanged, run the conflict check) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 470.0 Tm (against your matter database. This is non-negotiable and non-delegable in spirit -- but the mechanics of) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 455.5 Tm (searching names and flagging hits are pure process. Make it automatic and logged.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 434.0 Tm (Step 3: Qualify ruthlessly. Not every case is your case. Build a standard questionnaire: jurisdiction,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 419.5 Tm (issue type \(custody, support, property, DV\), urgency, opposing party, prior representation, ability to fund) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 405.0 Tm (a retainer. A prospect who can't answer basic questions is data. A prospect who won't is a signal.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 383.5 Tm (Step 4: Schedule the consult without the phone tag. Consultations should be booked online with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 369.0 Tm (prepayment or a clear no-show policy, and the questionnaire should arrive before the call. You walk into) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 354.5 Tm (every consult already knowing the fact pattern's shape. That's the difference between a 45-minute) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 340.0 Tm (discovery call and a 20-minute closing call.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 318.5 Tm (Step 5: Follow up like a firm with a marketing department. The "I need to think about it" leads need a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 304.0 Tm (sequence: a 24-hour check-in, a 72-hour value touch \(a relevant article or a one-line answer to their) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 289.5 Tm (stated worry\), a 7-day final nudge. Most solos do zero of these. Doing all three doubles your effective) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 275.0 Tm (close rate on warm leads.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 244.5 Tm (How this runs on leverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 226.5 Tm (Inside the FamilyCase.AI workspace, intake is one of Oliver's jobs: lead capture, conflict check,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 212.0 Tm (consultation scheduling, questionnaires, and conversion -- managed end to end, surfaced to you as a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 197.5 Tm (sorted queue. You see "three new qualified consults booked, one conflict flagged, two warm leads need) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 183.0 Tm (a nudge" instead of a pile of voicemails. The judgment -- who to take, what to quote -- stays yours. The) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 168.5 Tm (machinery runs itself.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 147.0 Tm (Leverage principle #2: Every inquiry you don't answer within an hour is a donation to your competitor.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 132.5 Tm (Automate the response; keep the decision.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 105.0 m 548 105.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 79.0 Tm (3. Evidence Without the Grind: Timelines, Exhibit Indexes, and the Truth of) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (3) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 4681 >>
+stream
+BT /F2 14.5 Tf 1 0 0 1 64.0 714.0 Tm (Your Case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 692.0 Tm (Ask any family lawyer what eats their week, and after "clients," the answer is evidence: the 400-page) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 677.5 Tm (text-message export, the bank statements in three formats, the photos with no dates, the school records) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 663.0 Tm (that arrived as a fax of a fax. Somewhere in that pile is the story that wins custody -- and finding it is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 648.5 Tm (currently a $200/hour scavenger hunt performed by the most expensive person in the building: you.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 618.0 Tm (The timeline is the case) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 600.0 Tm (In family law, chronology is argument. "On March 3rd, he missed the exchange. On March 5th, the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 585.5 Tm (teacher emailed about the bruise. On March 12th, the pediatrician visit." A judge absorbs a timeline in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 571.0 Tm (minutes; a narrative takes an hour and loses half the room.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 549.5 Tm (Build the master chronology first, argue second. Every dated event from every source, in one list, each) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 535.0 Tm (entry tied to its source document. When Donna builds a source-backed chronology from your evidence,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 520.5 Tm (that's what she's doing: pulling every dated event and pinning it to the exhibit it came from.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 499.0 Tm (Flag contradictions early -- they're gold. "Mom says the incident was in June; the ER record says) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 484.5 Tm (August." Contradictions are where cases turn. A system that flags them automatically -- "I pulled every) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 470.0 Tm (dated event from the exhibits and flagged two contradictions -- here they are, you decide" -- hands you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 455.5 Tm (the cross-examination outline before you've even opened the file.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 425.0 Tm (The exhibit index: your chain of custody, ready for trial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 407.0 Tm (Every exhibit needs: a number, a description, a date, a source, a custodian, a foundation checklist, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 392.5 Tm (a readiness gate. Building this by hand the week before trial is how exhibits get excluded. Building it as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 378.0 Tm (evidence arrives -- each item indexed, custody-chain counted, foundation checklist attached -- is how) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 363.5 Tm (you walk into trial with a binder that's already clean.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 333.0 Tm (The best-interest map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 315.0 Tm (Custody cases turn on statutory best-interest factors, and every state has its list. Map your evidence to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 300.5 Tm (the factors: which exhibits prove stability, which prove involvement, which prove the other parent's) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 286.0 Tm (deficits. When your evidence is organized by factor, your declaration practically writes itself -- and your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 271.5 Tm (argument at hearing has a spine.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 241.0 Tm (The workflow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 222.0 Tm (-  Ingest everything into one evidence store the moment it arrives -- client uploads, subpoena returns,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 207.5 Tm (discovery responses.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 190.0 Tm (-  Generate the chronology from the evidence, source-linked.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 172.5 Tm (-  Review the contradiction flags -- you decide what they mean.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 155.0 Tm (-  Index exhibits with custody and foundation checklists as they arrive.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 137.5 Tm (-  Map to best-interest factors so the story is always one click away.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 121.0 Tm (You review every page of it. But reviewing a drafted timeline takes an hour; building one from raw) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 106.5 Tm (exhibits takes a week. That gap is your leverage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 85.0 Tm (Leverage principle #3: The lawyer who knows the record cold wins the hearing. Leverage doesn't) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 70.5 Tm (replace knowing the record -- it gives you the time to know it.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (4) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 4153 >>
+stream
+0.62 0.68 0.78 RG 0.7 w 64 720.0 m 548 720.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 694.0 Tm (4. Deposition Prep in Hours, Not Weeks) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 672.0 Tm (The other side bills 40 hours prepping a deposition. Their associate reads the file, outlines the witness,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 657.5 Tm (drafts the questions, builds the exhibit list, and the partner reviews it all.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 636.0 Tm (You can press a button and get the same packet -- then spend your time on the part that actually) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 621.5 Tm (matters: strategy.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 591.0 Tm (What a complete depo prep packet contains) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 573.0 Tm (A serious deposition prep packet isn't a list of questions. It's a system:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 550.5 Tm (-  Witness outline with every line of questioning, ordered by theme) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 533.0 Tm (-  Exhibit list, cross-referenced to your evidence index, with the impeachment exhibits flagged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 515.5 Tm (-  Impeachment map: prior statements \(declarations, texts, interrogatory answers\) laid against the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 501.0 Tm (topics where the witness is likely to stray -- so you know exactly which document to hold up) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 483.5 Tm (-  Anticipated answers + follow-ups: the three most likely evasions for each key question, with the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 469.0 Tm (follow-up that boxes the witness in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 451.5 Tm (-  Objections cheat-sheet by topic: so your associate -- or you, mid-deposition -- never fumbles a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 437.0 Tm (foundation objection under pressure) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 411.5 Tm (The leverage workflow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 392.5 Tm (-  Feed the record in. The chronology, the exhibit index, the prior statements -- the packet is only as) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 378.0 Tm (good as the record it's built from. \(This is why Chapter 3 comes first.\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 360.5 Tm (-  Generate the full packet as a draft. Donna drafts the assist packet and pressure-tests it --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 346.0 Tm (self-critiquing, filling gaps, flagging weak spots, rebuilding until it's airtight -- before you ever see it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 328.5 Tm (-  You refine, approve, and own it. Cut the questions that don't fit your style. Add the one you know) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 314.0 Tm (from the consult. Reorder the themes to match your theory. Nothing's final until you say so.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 296.5 Tm (-  Walk in with the impeachment map memorized. The 40 hours the other side billed? You spent 4 --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 282.0 Tm (and 3 of those were thinking, not formatting.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 265.5 Tm (The point isn't that the draft is perfect. The point is that you start from a finished packet, not a blank) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 251.0 Tm (page. Blank pages are where solo hours go to die.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 229.5 Tm (Leverage principle #4: Never start from a blank page. A drafted packet you refine beats a perfect outline) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 215.0 Tm (you never had time to write.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 187.5 m 548 187.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 161.5 Tm (5. Trial Prep: The Binder, the Proof Chart, and the Foundations) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 139.5 Tm (Trial prep is where the resource gap hurts most. The big firm has a war room. You have a dining table) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 125.0 Tm (and a prayer. Leverage closes that gap with three artifacts: the trial binder, the proof chart, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 110.5 Tm (pre-cleared exhibit foundations.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 80.0 Tm (The trial binder) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (5) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 4505 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 64.0 726.0 Tm (Your binder is your second brain at counsel table. It holds:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 703.5 Tm (-  Witness order with one-page witness sheets: who, what they'll say, what they need from you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 686.0 Tm (-  Direct and cross outlines for every witness -- the direct built from your theory, the cross built from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 671.5 Tm (impeachment map) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 654.0 Tm (-  Exhibit list with foundations pre-cleared: each exhibit's foundation checklist completed before trial,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 639.5 Tm (gated so nothing unready slips into the binder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 622.0 Tm (-  Motions in limine drafted from the issues you flagged months ago) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 604.5 Tm (-  Objection playbook: the objections you expect, with the responses and the case law, tabbed and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 590.0 Tm (ready) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 572.5 Tm (-  Opening and closing skeletons drawn from your theory of the case -- the through-line that turns a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 558.0 Tm (pile of evidence into a story) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 532.5 Tm (The proof chart) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 514.5 Tm (A proof chart is brutally simple and brutally effective: rows are the elements you must prove \(or the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 500.0 Tm (best-interest factors you must win\), columns are your witnesses and exhibits. Every cell is either filled or) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 485.5 Tm (it's a hole. Holes get filled before trial, not discovered during it. Drafting the chart from your chronology) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 471.0 Tm (and exhibit index takes an AI minutes; filling the holes is your job -- and now you can see them.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 440.5 Tm (Exhibit foundations, pre-cleared and gated) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 422.5 Tm (Nothing deflates a trial lawyer like an excluded exhibit. The readiness gate is simple: no exhibit enters) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 408.0 Tm (the trial binder until its foundation checklist is complete -- custodian identified, chain of custody) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 393.5 Tm (documented, authentication path clear. When exhibits are indexed with foundation checklists from the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 379.0 Tm (day they arrive \(Chapter 3\), "trial ready" is a filter, not a fire drill.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 348.5 Tm (The workflow) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 329.5 Tm (-  Ninety days out: generate the proof chart from the record. Identify the holes. That's your discovery) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 315.0 Tm (and subpoena plan.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 297.5 Tm (-  Sixty days out: draft the witness outlines and the motions in limine.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 280.0 Tm (-  Thirty days out: gate the exhibits. Anything not foundation-ready gets fixed or cut.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 262.5 Tm (-  Two weeks out: assemble the binder. Opening and closing skeletons from your theory.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 245.0 Tm (-  You review everything. Every outline, every foundation, every word of the opening. The AI drafts; the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 230.5 Tm (lawyer decides.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 214.0 Tm (Leverage principle #5: Trial is won in the 90 days before it. Leverage buys you those 90 days by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 199.5 Tm (handling the 900 days of prep work you'd otherwise be doing at midnight.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 172.0 m 548 172.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 146.0 Tm (6. Client Comms: Calm Clients, Fewer 9 PM Calls, More Referrals) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 124.0 Tm (Family law clients are living the worst months of their lives. They're anxious, they're angry, and they call) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 109.5 Tm (-- at 9 PM, on Sundays, three times about the same hearing date. Every solo knows the math: client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 95.0 Tm (hand-holding is the job, but it's also the thing that keeps you from doing the job.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 73.5 Tm (The answer isn't less communication. It's better-structured communication.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (6) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 4344 >>
+stream
+BT /F2 12 Tf 1 0 0 1 64.0 717.0 Tm (The client portal: answer the questions that keep them up at night) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 699.0 Tm (Your clients have three questions on loop: Where are my kids in this process? What's next? Are you on) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 684.5 Tm (it? A plain-language client portal answers all three without a phone call: their roadmap, their documents,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 670.0 Tm (their approvals, their billing -- in one place, in plain English.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 648.5 Tm (Fewer panicked calls. Faster approvals on drafts and questionnaires. And here's the part solos) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 634.0 Tm (underestimate: a calm client is a client who refers you. In family law, referrals are the entire marketing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 619.5 Tm (budget. The portal is a referral engine wearing a communications tool's clothes.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 589.0 Tm (Tone-check the hard messages) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 571.0 Tm (Co-parenting communication is a minefield, and your clients keep handing you live grenades: the hostile) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 556.5 Tm (text they want to send to their ex at midnight. Paste it in, get it rewritten into neutral, child-focused) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 542.0 Tm (language -- with high-risk messages flagged for your review before anything goes out.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 520.5 Tm (This does three things: it protects the client from themselves, it protects the record \(judges read these) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 506.0 Tm (messages\), and it turns a 20-minute "talk me off the ledge" call into a 2-minute review. Multiply that by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 491.5 Tm (every high-conflict case in your practice.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 461.0 Tm (The triage rule) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 443.0 Tm (Not every message needs you. A communications workspace that brings portal and matter messages) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 428.5 Tm (into one triage view -- with AI-drafted replies staged for your sign-off -- lets you clear 30 messages in 15) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 414.0 Tm (minutes instead of drowning in them all day. You still approve every send. But "approve" takes seconds;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 399.5 Tm ("compose from scratch while anxious" takes a career.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 369.0 Tm (Set the boundaries once, enforce them forever) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 351.0 Tm (Put your communication policy in the engagement letter and in the portal: response windows,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 336.5 Tm (emergency definitions, after-hours protocol. Then let the system enforce it -- auto-acknowledgments,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 322.0 Tm (expected-response times, escalation paths. Boundaries you have to personally defend aren't) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 307.5 Tm (boundaries; they're arguments waiting to happen.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 286.0 Tm (Leverage principle #6: Clients don't need more of your time. They need more certainty. Certainty scales;) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 271.5 Tm (your hours don't.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 244.0 m 548 244.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 218.0 Tm (7. Trust Accounting Guardrails: Sleep at Night) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 196.0 Tm (Nothing ends a solo practice faster than a trust-account violation. Not a lost trial -- a lost ledger. And) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 181.5 Tm (trust accounting is exactly the kind of work solos do worst: repetitive, detail-dense, easy to postpone,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 167.0 Tm (catastrophic to get wrong. It's done at 11 PM on a Sunday, in a spreadsheet, while exhausted.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 145.5 Tm (That's not a discipline problem. That's a systems problem.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 115.0 Tm (What "guardrails" actually means) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 97.0 Tm (Guardrails aren't a better spreadsheet. They're a system where the dangerous thing is hard to do by) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 82.5 Tm (accident:) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (7) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 4466 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 68.0 725.0 Tm (-  Matter-level trust ledgers -- every client dollar tracked per matter, not pooled in your head) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 707.5 Tm (-  Balance monitoring -- retainers below replenishment thresholds flagged before you do work you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 693.0 Tm (can't bill against) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 675.5 Tm (-  Reconciliation discipline -- IOLTA reconciliation on a schedule, not on a panic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 658.0 Tm (-  Invoice drafts with trust context -- when you generate an invoice, you see the trust balance alongside) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 643.5 Tm (it, so you never bill blind) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 618.0 Tm (The Sunday-night replacement) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 600.0 Tm (Picture the alternative to your current Sunday: Oliver's radar shows trust, deadlines, evidence, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 585.5 Tm (billing health across every matter at a glance. "Three retainers are below replenishment, two invoices) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 571.0 Tm (are 40 days out." You see the queue sorted by what protects the firm first -- and you handle it in twenty) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 556.5 Tm (minutes on a Tuesday morning instead of discovering it during a bar complaint.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 526.0 Tm (The non-negotiables) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 507.0 Tm (-  Never commingle. Not once, not "just until Friday." The ledger is per-matter, always.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 489.5 Tm (-  Reconcile monthly, minimum. Your jurisdiction likely requires it. The system should make it a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 475.0 Tm (checklist item, not a research project.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 457.5 Tm (-  Replenishment triggers are automatic. When a retainer drops below the threshold in the fee) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 443.0 Tm (agreement, the client gets the notice and you get the flag -- same day.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 425.5 Tm (-  Every transfer is logged. An immutable audit log of who moved what, when. If you ever have to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 411.0 Tm (prove it, the proof exists.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 394.5 Tm (Trust accounting is the least glamorous chapter in this book and the most important. Leverage here isn't) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 380.0 Tm (about speed -- it's about never having the problem in the first place.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 358.5 Tm (Leverage principle #7: The cheapest malpractice insurance is a system that won't let you make the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 344.0 Tm (mistake.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 316.5 m 548 316.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 290.5 Tm (8. Pricing the Leverage: Flat Fees With Margin, Hourly With Confidence) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 268.5 Tm (Here's the pricing secret the big firms don't want you to know: their costs are mostly people. Yours are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 254.0 Tm (about to be mostly leverage -- and leverage has a very different cost curve.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 223.5 Tm (Why solos underprice) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 205.5 Tm (Solos price from fear: fear the client will walk, fear the case will explode, fear the hours. So they quote) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 191.0 Tm (low hourly rates and eat the overruns, or they quote flat fees and get destroyed by scope creep. Both) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 176.5 Tm (failures come from the same root: you're pricing your hours, and your hours are finite and unpredictable.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 146.0 Tm (Price the outcome, keep the leverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 128.0 Tm (When Donna drafts the declaration in 20 minutes instead of 6 hours, a flat fee stops being a gamble and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 113.5 Tm (starts being a margin. The work still gets your full review -- the client gets the same \(or better\) quality --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 99.0 Tm (but your cost to deliver collapses. That's the leverage dividend, and you have three choices for it:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 76.5 Tm (-  Keep prices, take margin. Same fees, far lower delivery cost. Your effective hourly rate doubles or) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (8) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 4341 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 80.0 726.0 Tm (triples.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 708.5 Tm (-  Lower prices, take volume. Undercut the firm across the table on routine matters \(uncontested) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 694.0 Tm (divorces, simple modifications\) while maintaining margin. They can't follow you down -- their cost) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 679.5 Tm (structure won't allow it.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 662.0 Tm (-  Split the difference. This is usually right: modestly sharper pricing, significantly better margin, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 647.5 Tm (capacity for more cases.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 622.0 Tm (The flat-fee playbook for family law) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 604.0 Tm (Flat fees work when scope is defined and delivery is systematized. Both are now true for more of your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 589.5 Tm (practice than you think:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 567.0 Tm (-  Define the phases: petition/response, temporary orders, discovery, mediation, trial prep, trial. Price) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 552.5 Tm (per phase, not per case.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 535.0 Tm (-  Build the scope fence: what's included \(two rounds of declaration revisions, one mediation session\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 520.5 Tm (and what triggers a new phase \(trial setting, custody evaluation\).) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 503.0 Tm (-  Let leverage absorb the variance: the case that needs three declaration drafts instead of two used to) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 488.5 Tm (cost you 12 hours. Now it costs you 40 minutes of review. Variance stops being scary when delivery) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 474.0 Tm (is cheap.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 456.5 Tm (-  Hourly still has its place: high-conflict litigation with unpredictable scope stays hourly -- but now you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 442.0 Tm (can show the client exactly where the hours went, because the system tracked the work.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 416.5 Tm (The retainer conversation, upgraded) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 398.5 Tm ("We've systematized our practice so routine work is handled efficiently and reviewed by me personally.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 384.0 Tm (That means a predictable fee for you and my full attention where it counts -- strategy and court." Clients) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 369.5 Tm (don't buy hours. They buy certainty and outcomes. Sell those.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 348.0 Tm (Leverage principle #8: When your cost to deliver falls, don't just work cheaper -- price smarter. Margin is) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 333.5 Tm (what turns leverage into wealth.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 306.0 m 548 306.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 280.0 Tm (9. Hiring vs. AI Teammates: Run the Numbers) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 258.0 Tm (Every growing solo hits the same wall: "I need help, but I can't afford help." A full-time paralegal runs) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 243.5 Tm (well into six figures with benefits before they open a file -- and that's before recruiting costs, training) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 229.0 Tm (time, management overhead, sick days, turnover, and the month they quit mid-trial.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 207.5 Tm (Let's run the actual comparison.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 177.0 Tm (The true cost of a hire) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 158.0 Tm (-  Salary + benefits: $65,000-$95,000+ for a competent family-law paralegal, depending on market) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 140.5 Tm (-  Payroll taxes, insurance, workspace: add 25-35%) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 123.0 Tm (-  Your management time: 3-5 hours a week minimum -- the most expensive hours in the firm) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 105.5 Tm (-  Turnover risk: the average tenure means you'll do this again in 2-3 years, including the 3-month) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 80.0 91.0 Tm (ramp each time) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 73.5 Tm (-  Capacity ceiling: one paralegal is one paralegal. When caseload spikes, they're drowning exactly) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (9) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 4391 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 80.0 726.0 Tm (when you are) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 709.5 Tm (Fully loaded: $90,000-$140,000/year for one human, with a hard capacity ceiling and ongoing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 695.0 Tm (management cost.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 664.5 Tm (The AI teammate model) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 646.5 Tm (Donna \(Paralegal AI\) drafts your evidence timelines, exhibit indexes, best-interest maps, depo and trial) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 632.0 Tm (prep packets, and form-based draft outlines -- every fact cited, everything waiting for your review. Oliver) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 617.5 Tm (\(firm-ops AI\) runs intake end to end, tracks trust ledgers and IOLTA reconciliation, drafts invoices with) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 603.0 Tm (trust-balance context, and surfaces the risk signals across every matter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 581.5 Tm (They never sleep. They never quit mid-trial. They never call in sick. They scale with your caseload) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 567.0 Tm (instead of your headcount. And they're included in a flat seat -- FamilyCase Professional is $999 per) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 552.5 Tm (lawyer per month -- not billed as separate headcount.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 522.0 Tm (The decision framework) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 504.0 Tm (Hire a human when: you need in-person presence \(court filings, client hand-holding at the office\), you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 489.5 Tm (need someone to exercise judgment independently, or your volume justifies a full-time role even after) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 475.0 Tm (leverage.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 453.5 Tm (Deploy AI teammates when: the work is draft-organize-flag-surface -- high-volume, pattern-based, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 439.0 Tm (reviewable. That's 70-80% of what a paralegal does in a family law practice.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 417.5 Tm (Do both when: you're growing. The AI teammates absorb the volume spikes and the grind work; your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 403.0 Tm (human hire focuses on client-facing work and judgment calls. One human + AI teammates outperforms) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 388.5 Tm (two humans at half the cost -- and nobody quits.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 367.0 Tm (The question isn't "AI or humans." It's "what's the highest-value use of every dollar and every hour.") Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 352.5 Tm (Run your own numbers with the worksheet in Chapter 12.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 331.0 Tm (Leverage principle #9: Don't hire for work a system can draft. Hire for judgment, presence, and client) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 316.5 Tm (trust -- and let leverage handle everything else.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 289.0 m 548 289.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 263.0 Tm (10. Your 90-Day Implementation Plan) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 241.0 Tm (Reading about leverage is not leverage. Here's the 90-day rollout -- designed for a working solo with a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 226.5 Tm (full caseload, no IT department, and no patience for disruption.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 196.0 Tm (Days 1-30: Foundation -- stop the bleeding) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 178.0 Tm (Week 1: Get in the workspace. Set up your FamilyCase workspace and run the white-glove migration:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 163.5 Tm (matters, clients, time entries, trust ledger, documents, and calendar come over from Clio, MyCase,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 149.0 Tm (PracticePanther, or wherever you live now -- fields mapped for you. Your old system stays live until you) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 134.5 Tm (say go. No data-entry weekends.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 113.0 Tm (Week 2: Fix intake. Turn on the intake pipeline: lead capture, conflict check, consultation scheduling,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 98.5 Tm (questionnaires. Write your qualification criteria and your follow-up sequence \(24-hour, 72-hour, 7-day\).) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 84.0 Tm (From this week forward, no inquiry waits more than an hour for a response.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (10) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 4701 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 64.0 726.0 Tm (Week 3: Fix trust. Migrate the trust ledger, set replenishment thresholds per your fee agreements, and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 711.5 Tm (turn on the risk radar. Run your first reconciliation in the new system. This is the week you stop dreading) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 697.0 Tm (Sundays.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 675.5 Tm (Week 4: Fix comms. Launch the client portal for active matters. Publish your communication policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 661.0 Tm (\(response windows, emergency definitions\). Set up the message triage view with drafted replies staged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 646.5 Tm (for your sign-off.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 625.0 Tm (End-of-month check: intake response time under 1 hour, trust reconciled, portal live, zero dropped) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 610.5 Tm (inquiries. You're already operating differently.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 580.0 Tm (Days 31-60: Leverage -- build the case machine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 562.0 Tm (Weeks 5-6: Evidence. Pick your two most document-heavy active cases. Ingest the evidence, generate) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 547.5 Tm (the source-backed chronologies, review the contradiction flags. Build the exhibit indexes with foundation) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 533.0 Tm (checklists. Map the evidence to best-interest factors. You'll feel the deposition-prep chapter of this book) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 518.5 Tm (become real.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 497.0 Tm (Weeks 7-8: Prep. For your next deposition or hearing, generate the full prep packet -- witness outline,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 482.5 Tm (exhibit list, impeachment map, anticipated answers, objections cheat-sheet. Refine it, own it, walk in) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 468.0 Tm (with it. Time yourself against your old process. Most lawyers see prep time fall by 70%+ on the first run.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 446.5 Tm (Pricing review \(end of month 2\): Look at your last 60 days of matters. Where did leverage compress) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 432.0 Tm (delivery time? Those are your flat-fee candidates. Draft your phase-based flat-fee menu \(Chapter 8\) and) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 417.5 Tm (start quoting it on new matters.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 387.0 Tm (Days 61-90: Scale -- take the case anyway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 369.0 Tm (Weeks 9-10: Capacity. With intake, evidence, prep, comms, and trust running on leverage, audit your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 354.5 Tm (actual capacity. Most solos discover they can carry 30-50% more active matters at the same stress) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 340.0 Tm (level. Decide: more cases, better cases, or fewer hours. All three are valid. \(Pick one deliberately --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 325.5 Tm (don't drift.\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 304.0 Tm (Weeks 11-12: Growth. Point the intake machine at growth: reactivate old leads with the follow-up) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 289.5 Tm (sequence, ask calm portal-using clients for referrals \(Chapter 6\), and take the bigger case you've been) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 275.0 Tm (turning down -- the one the firm across the table assumed you'd never touch.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 253.5 Tm (End-of-quarter review: Run the hiring-vs-leverage numbers \(Chapter 9\) against your actual quarter.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 239.0 Tm (Check your effective hourly rate -- revenue divided by hours you worked, not hours the firm produced.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 224.5 Tm (That's the number leverage moves. Set the next quarter's target: it's usually "same hours, more) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 210.0 Tm (revenue" or "same revenue, my evenings back." Both are wins.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 188.5 Tm (Leverage principle #10: Implement in the order of pain: intake, trust, comms, evidence, prep, then) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 174.0 Tm (growth. Each layer funds the next with time.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 146.5 m 548 146.5 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 120.5 Tm (11. The Rules of Leverage: Guardrails That Keep You the Lawyer) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 98.5 Tm (Leverage without guardrails is a malpractice claim with extra steps. These rules are non-negotiable --) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 84.0 Tm (they're what make everything in this book responsible instead of reckless.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (11) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 4459 >>
+stream
+BT /F2 12 Tf 1 0 0 1 64.0 717.0 Tm (Rule 1: Every draft waits for your approval.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 699.0 Tm (Every AI draft -- timeline, outline, declaration, invoice, client message -- is a draft until you say) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 684.5 Tm (otherwise. Nothing goes out without your sign-off. Nothing gets filed without your review. This isn't a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 670.0 Tm (suggestion; it's the architecture. In FamilyCase, drafts are staged "ready for your review" -- never sent,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 655.5 Tm (never filed, until you approve.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 625.0 Tm (Rule 2: Every fact shows its source.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 607.0 Tm (A timeline entry without a source citation is a rumor with formatting. Every fact in every draft must trace) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 592.5 Tm (to the exhibit it came from. When you review, spot-check the citations -- especially on the points your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 578.0 Tm (argument depends on. Trust, but verify, then trust the verification.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 547.5 Tm (Rule 3: You are always the attorney of record.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 529.5 Tm (AI drafts and organizes work for attorney review. A licensed attorney -- you -- remains responsible for) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 515.0 Tm (legal judgment, client advice, filings, and strategy. FamilyCase doesn't replace a lawyer; it gives the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 500.5 Tm (lawyer leverage. Say it to yourself before every filing: my name, my responsibility.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 470.0 Tm (Rule 4: Verify jurisdiction-specific work.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 452.0 Tm (Form drafts, local rules, filing requirements -- AI gets you 90% there, but the last 10% is jurisdictional.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 437.5 Tm (When Donna drafts from form outlines \(FL-300, FL-311, declarations, discovery\), confirm against your) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 423.0 Tm (local rules before filing. The prompt to check is built in; the checking is yours.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 392.5 Tm (Rule 5: Protect the data like it's your license -- because it is.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 374.5 Tm (Client data in an AI workspace must be tenant-isolated, encrypted in transit and at rest, and never used) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 360.0 Tm (to train public models. Audit logs should record who did what, for chain-of-custody integrity. If a tool) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 345.5 Tm (can't promise that, it doesn't touch client data. \(FamilyCase is built on exactly this posture: tenant) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 331.0 Tm (isolation enforced at the database level, encrypted evidence storage, hash-chained audit logs, and a flat) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 316.5 Tm (rule that client data never trains a public model.\)) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 286.0 Tm (Rule 6: Keep the human in the hard conversations.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 268.0 Tm (Tone-checked messages, drafted replies, portal updates -- all fine with your review. But the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 253.5 Tm (conversation where you tell a client they're likely to lose custody? That's you, live, human. Leverage) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 239.0 Tm (handles the routine so you can be fully present for the moments that require a lawyer's judgment and a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 224.5 Tm (human's empathy.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 194.0 Tm (Rule 7: Know when to turn it off.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 176.0 Tm (If a draft doesn't sound like you, don't ship it -- rewrite it. If a contradiction flag doesn't make sense,) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 161.5 Tm (investigate it. If the system ever nudges you toward something your judgment rejects, your judgment) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 147.0 Tm (wins. Every time. Leverage serves the lawyer; never the reverse.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 125.5 Tm (Leverage principle #11: The attorney who reviews everything the AI drafts is more careful than the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 111.0 Tm (attorney doing it all by hand -- because review is a distinct skill, and now you have time to actually do it.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (12) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 3616 >>
+stream
+0.62 0.68 0.78 RG 0.7 w 64 720.0 m 548 720.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 694.0 Tm (12. The Leverage Toolkit: Checklists You Can Use Today) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 672.0 Tm (Tear these out \(metaphorically -- it's a PDF\). Use them Monday.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 641.5 Tm (Checklist A: The Intake Machine) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 622.5 Tm (-  Every inquiry lands in one queue with a timestamp) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 605.0 Tm (-  Auto-response goes out in under 60 seconds) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 587.5 Tm (-  Conflict check runs before any substantive conversation -- and is logged) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 570.0 Tm (-  Standard qualification questionnaire \(jurisdiction, issues, urgency, opposing party, funding\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 552.5 Tm (-  Consultations booked online with prepayment / no-show policy) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 535.0 Tm (-  Questionnaire completed before the consult) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 517.5 Tm (-  Follow-up sequence: 24-hour check-in, 72-hour value touch, 7-day final nudge) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 500.0 Tm (-  Weekly review: conversion rate by source, response-time audit) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 474.5 Tm (Checklist B: Evidence & Trial Readiness) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 455.5 Tm (-  All evidence ingested into one store on arrival) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 438.0 Tm (-  Master chronology generated, every entry source-cited) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 420.5 Tm (-  Contradiction flags reviewed -- you decided what each one means) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 403.0 Tm (-  Exhibit index current: number, description, date, source, custodian) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 385.5 Tm (-  Foundation checklist attached to every exhibit) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 368.0 Tm (-  Readiness gate enforced: nothing unready enters the trial binder) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 350.5 Tm (-  Evidence mapped to best-interest factors \(custody cases\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 333.0 Tm (-  Proof chart drafted 90 days before trial; holes assigned owners and deadlines) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 307.5 Tm (Checklist C: Deposition / Hearing Prep Packet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 288.5 Tm (-  Witness outline with every line of questioning, ordered by theme) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 271.0 Tm (-  Exhibit list cross-referenced to the evidence index) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 253.5 Tm (-  Impeachment map: prior statements vs. likely testimony) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 236.0 Tm (-  Anticipated answers + follow-ups for each key question) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 218.5 Tm (-  Objections cheat-sheet by topic) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 201.0 Tm (-  You refined, reordered, and approved every page) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 183.5 Tm (-  Impeachment exhibits tabbed and in order) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 158.0 Tm (Checklist D: Trust & Billing Health \(weekly, 20 minutes\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 139.0 Tm (-  Trust ledger reconciled \(monthly minimum; review weekly\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 121.5 Tm (-  Retainers below replenishment threshold flagged -- notices sent same day) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 104.0 Tm (-  Unbilled totals reviewed; invoice drafts generated with trust-balance context) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 86.5 Tm (-  Invoices 30+ days out chased) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (13) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 3438 >>
+stream
+BT /F1 10.5 Tf 1 0 0 1 68.0 725.0 Tm (-  No commingling, no exceptions -- ever) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 699.5 Tm (Checklist E: Hiring vs. Leverage Worksheet) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 681.5 Tm (Fill this in with your real numbers:) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 660.0 Tm (Line -- Your number) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 638.5 Tm (Paralegal salary + benefits \(annual\) -- $______) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 617.0 Tm (Payroll tax, insurance, workspace \(+25-35%\) -- $______) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 595.5 Tm (Your management hours/week your hourly rate 50 -- $______) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 574.0 Tm (Recruiting + 3-month ramp, amortized -- $______) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 552.5 Tm (Total annual cost of one hire -- $______) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 531.0 Tm (FamilyCase Professional \($999/mo 12\) -- $11,988) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 509.5 Tm (Hours/week the AI teammates absorb your rate 50 -- $______ \(value\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 488.0 Tm (Additional matters you can carry avg. fee -- $______ \(revenue\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 466.5 Tm (If the hire costs 4-6 the seat and the seat absorbs the grind work -- and for most solos, it does -- the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 452.0 Tm (math answers itself.) Tj ET
+BT /F2 12 Tf 1 0 0 1 64.0 421.5 Tm (Checklist F: The 90-Day Rollout \(from Chapter 10\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 402.5 Tm (-  Days 1-30: workspace live, intake fixed, trust fixed, comms fixed) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 385.0 Tm (-  Days 31-60: evidence machine on two live cases, first AI-assisted prep packet, pricing review) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 68.0 367.5 Tm (-  Days 61-90: capacity audit, growth push, quarterly leverage review) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 345.0 m 548 345.0 l S
+BT /F2 14.5 Tf 1 0 0 1 64.0 319.0 Tm (A Final Word: Take the Case Anyway) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 297.0 Tm (The firm across the table is still bigger. They still have the paralegals and the war room and the) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 282.5 Tm (letterhead.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 261.0 Tm (But leverage was never really about headcount. It was about throughput -- how much excellent work a) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 246.5 Tm (practice can produce, how fast, and how reliably. For a hundred years, throughput meant payroll. Now it) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 232.0 Tm (means systems with a lawyer in charge.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 210.5 Tm (You're one lawyer. Start acting like twenty.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 189.0 Tm (Every draft reviewed. Every fact cited. Every word yours.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 167.5 Tm (See the real FamilyCase workspace and schedule a firm-safe demo ->) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 146.0 Tm (FamilyCase.AI -- AI that drafts. A lawyer who decides. Your old system stays live until you say go.) Tj ET
+0.62 0.68 0.78 RG 0.7 w 64 118.5 m 548 118.5 l S
+BT /F1 10.5 Tf 1 0 0 1 64.0 104.5 Tm (\(c\) 2026 FamilyCase.AI. This playbook is educational content for attorneys and does not constitute legal) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 64.0 90.0 Tm (advice. All AI-assisted work described should be reviewed by a licensed attorney before legal use.) Tj ET
+BT /F1 8 Tf 1 0 0 1 64 34 Tm (The Solo Family Lawyer's Leverage Playbook -- FamilyCase.AI) Tj ET
+BT /F1 8 Tf 1 0 0 1 520 34 Tm (14) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Title (The Solo Family Lawyer's Leverage Playbook) /Author (FamilyCase.AI) /Creator (FamilyCase.AI) >>
+endobj
+xref
+0 36
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000206 00000 n 
+0000000303 00000 n 
+0000000405 00000 n 
+0000000510 00000 n 
+0000000619 00000 n 
+0000000775 00000 n 
+0000004588 00000 n 
+0000004745 00000 n 
+0000009256 00000 n 
+0000009414 00000 n 
+0000014259 00000 n 
+0000014417 00000 n 
+0000019151 00000 n 
+0000019309 00000 n 
+0000023515 00000 n 
+0000023673 00000 n 
+0000028231 00000 n 
+0000028389 00000 n 
+0000032786 00000 n 
+0000032944 00000 n 
+0000037463 00000 n 
+0000037621 00000 n 
+0000042015 00000 n 
+0000042173 00000 n 
+0000046617 00000 n 
+0000046775 00000 n 
+0000051529 00000 n 
+0000051687 00000 n 
+0000056199 00000 n 
+0000056357 00000 n 
+0000060026 00000 n 
+0000060184 00000 n 
+0000063675 00000 n 
+trailer
+<< /Size 36 /Root 1 0 R /Info 35 0 R >>
+startxref
+63798
+%%EOF
